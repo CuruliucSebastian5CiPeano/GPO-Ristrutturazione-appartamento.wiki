@@ -57,7 +57,7 @@ In una metafora geografica, descrivendo un area, ad esempio il centro di Torino,
 * > a est da San Maurizio (città)
 > La parte piu' importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
 
-![](https://ibb.co/3d9ySsH)
+
 
 # Analisi dei rischi
 sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
