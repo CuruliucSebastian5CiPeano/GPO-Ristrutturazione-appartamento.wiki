@@ -1,21 +1,20 @@
-**Breve descrizione dell'idea**
-Sono entrato in un nuovo capitolo della storia della mia vita, mi sono diplomato, ho trovato un lavoro, e adesso vado a vivere da solo.
+# Breve descrizione dell'idea
 
-Ho trovato questo appartamento che pero' ha bisogno di una completa ristrutturazione.
+Sono entrato in un nuovo capitolo della storia della mia vita, dopo essermi diplomato e trovato una casa.. sono pronto a vivere finalmente da solo.
 
-Vorrei che l'appartamento fosse accogliente e si addicesse al mio stile di vita.
+Ho trovato questo appartamento che pero' ha bisogno di una ristrutturazione in alcuni punti.
 
-Non e' molto grande ma vorrei che ci fosse la stanza da letto per me e una stanza da letto per gli ospiti, visto che mi piace molto ospitare amici.
+Non è come me lo sarei immaginato ma gradirei avere almeno una stanza per me e una per gli ospiti.. visto che mi piace ospitare gli amici e stare sempre in compagnia.
 
 Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 
-Benefici attesi dalla sua realizzazione
-respirare un aria di nuovo, giovane e moderno, che rispecchiasse i miei gusti.
+**Benefici attesi dalla sua realizzazione**
+
+Respirare un aria di nuovo, giovane e moderno, che rispecchiasse i miei gusti.
 poter avere posto per tutte le cose (abbastanza armadi)
 ambienti luminosi
-poter avere posto per lavatrice e asciugatrice
-cucina con lavastoviglie
 camera per gli ospiti che possa anche funzionare come studio
+
 Obiettivi del progetto
 S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
 M = Measurable (Misurabile) Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
