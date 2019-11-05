@@ -1,6 +1,6 @@
 # Breve descrizione dell'idea
 
-Sono entrato in un nuovo capitolo della storia della mia vita, dopo essermi diplomato e trovato una casa.. sono pronto a vivere finalmente da solo.
+Sono entrato in un nuovo capitolo della storia della mia vita, dopo essermi diplomato,trovato un lavoro ed infine una casa in cui trasferirmi.. sono pronto a vivere finalmente da solo.
 
 Ho trovato questo appartamento che pero' ha bisogno di una ristrutturazione in alcuni punti.
 
@@ -16,46 +16,50 @@ Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 4. Ambiente al quanto luminoso, preferibilmente in led così risparmio
 5. Camera degli ospiti che posso usare anche come un piccolo ufficio
 
-Obiettivi del progetto
-S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
-M = Measurable (Misurabile) Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
-A = Achievable (Raggiungibile) Resta coi piedi per terra, il tuo progetto deve essere realistico e commisurato alle risorse e alle capacità di cui disponi;
-R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
-T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
-Open-Space (fusione cucina + soggiorno)
-2 camere da letto
-2da camera che possa ospitare scrivania
-n.1 bagno che possa ospitare lavatrice e asciugatrice a gas
-n.1 armadio per camera padronale
-n.1 armadio per camera ospiti/studio
-n.1 armadio bagno/lavanderia
-n.1 armadio soggiorno/cucina
-impianto domotico
-Realizzato in 6 mesi
-Attori Principali e loro ruolo (STAKEHOLDERs)
-committente: Me medesimo
-Project Manager: Me medesimo
-Architetto: studio pinco-pallo
-Azienda edile: ristrutturazione S.r.l.
-Finanzieri: Genitori, banca
-Permessi: comune e condominio
-Disturbati: condomini
-Ambito di progetto
-L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
+# Obiettivi del progetto
+* S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
+* M = Measurable (Misurabile) Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
+* A = Achievable (Raggiungibile) Resta coi piedi per terra,  il tuo progetto deve essere realistico e commisurato alle risorse e alle capacità di cui disponi;
+* R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
+* T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
+* Open-Space (fusione cucina + soggiorno)
+
+1. Una camera da letto
+1. Un soggiorno per ospitare gli ospiti ed una parte per un ufficio
+1. Un bagno che possa avere lo spazio per un 
+1. Un armadio per camera padronale
+1. Un armadio per camera ospiti
+1. Una postazione per il pc in ufficio
+1. Un armadietto per il bagno
+1. Realizzato in 4 mesi
+
+# Attori Principali e loro ruolo 
+
+* _committente: Il sottoscritto_
+* _Project Manager: Il sottoscritto_
+* _Architetto: studio Guarino Guarini_
+* _Azienda edile: Valentino ristrutturazioni S.r.l._
+* _Finanzieri: Intesa San Paolo S.p.a._
+* _Permessi: comune e condominio_
+* _Disturbati: condomini_
+
+# Ambito di progetto
+
+> L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
 In una metafora geografica, descrivendo un area, ad esempio il centro di Torino, per essere piu' chiari di cosa intendiamo, potremmo dire che:
 
 È delimitato:
 
-a nord da Corso Regina Margherita (quartiere Aurora) e Corso San Maurizio (quartiere Vanchiglia)
-a ovest da Corso Inghilterra (quartiere Cit Turin) e Corso Principe Oddone (quartiere San Donato)
-a sud da Corso Vittorio Emanuele II (quartieri Crocetta e San Salvario)
-a est dal fiume Po (quartiere Borgo Po)
-La parte piu' importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
+* > a nord da Corso Palermo (quartiere Barriera di Milano) e Corso Novara (quartiere Barriera di Milano)
+* > a ovest da Corso Giulio Cesare(quartiere Barriera di Mlano) e Corso Principe Oddone (quartiere San Donato)
+* > a sud da Corso Vittorio Emanuele II (quartieri Crocetta e San Salvario)
+* > a est da San Maurizio (città)
+> La parte piu' importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
 
-image
+![](https://ibb.co/3d9ySsH)
 
-Analisi dei rischi
+# Analisi dei rischi
 sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
 possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi
 Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
