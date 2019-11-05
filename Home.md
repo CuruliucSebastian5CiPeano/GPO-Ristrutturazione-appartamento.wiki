@@ -10,4 +10,4 @@ Una volta che si e' definito quello che si vuole realizzare, i primi passi sono:
 -lavoro di progettazione
 Entrambe hanno l'obiettivo di identificare le criticità' (eventuali problemi) prima che si verifichino per poterle gestire correttamente. Una cosa e' identificare un problema 6 mesi prima che si verifichi, dove avrei margine di manovra per azioni correttive, e un conto sarebbe identificare il problema nel momento in cui si manifesta (lo stesso giorno), in cui non avrei nessuna possibilità' di evitarlo.
 
-**Normalmente un problema identificato e risolto in anticipo (prima che si verifichi) costa in termini di risorse e tempo circa 1/10 rispetto a quanto costerebbe doverlo risolvere a posteriori. **
+Normalmente un problema identificato e risolto in anticipo (prima che si verifichi) costa in termini di risorse e tempo circa 1/10 rispetto a quanto costerebbe doverlo risolvere a posteriori. 
