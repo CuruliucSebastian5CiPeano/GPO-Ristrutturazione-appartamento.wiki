@@ -68,23 +68,24 @@ In una metafora geografica, descrivendo un area, ad esempio il centro di Torino,
 
 # Piano logico temporale
 
-[https://imgur.com/DqsIIIm](https://imgur.com/DqsIIIm)
+
 
 # Piano dei costi
-Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+Il budget è di 20000€. Al quale devo tenere conto delle spese in più per gli eventuali imprevisti, la quale somma è di 5000€. Devo essere in grado di mantenermi nella linea del budget senza oltrepassarlo oppure fare un altro mutuo in banca. 
 
-Procedure di verifica dell'avanzamento dei lavori
-Si identificano le seguenti MILE STONE:
+# Procedure di verifica dell'avanzamento dei lavori
+**Si identificano le seguenti MILE STONE:**
 
-Proposte dell'architetto
-Scelta del progetto da realizzare
-Rilascio permessi condominio e comune
-Inizio lavori
-Completamento Demolizione
-Completamento tubature
-Completamento Impianto elettrico
-Completamento Muri
-Cucina Installata
-Completamento stesura pavimento
-Completamento installazione porte e finestre
-Completamento installazione Accessori
+1. Proposte dell'architetto
+1. Scelta del progetto 
+1. Ottenere i permessi
+1. Inizio lavori
+1. Demolizione 
+1. Installazione tubature
+1. Installazione Impianto elettrico
+1. Rifacimento Muri
+1. Installare la cucina
+1. Completamento pavimento in piastrelle
+1. Installazione porte e finestre
+1. Installazione Accessori
+1. Fine lavori
