@@ -2,8 +2,8 @@
 
 **Dopo duri mesi di lavoro, sono riuscito a fare un mutuo in banca e comprare un appartamento.. è tempo di iniziare un nuovo capitolo nella mia vita!**
 
-**L'appartamento è da ristrutturare.**
-**A scuola ho studiato Gestione e Progetto, applico le conoscenze acquisite al PROGETTO della ristrutturazione per cercare di gestirlo al meglio che posso, cosi' da avere una maggiore possibilità' di successo e un maggior grado di soddisfazione nella realizzazione finale.**
+L'appartamento è da ristrutturare.
+A scuola ho studiato Gestione e Progetto, applico le conoscenze acquisite al PROGETTO della ristrutturazione per cercare di gestirlo al meglio che posso, cosi' da avere una maggiore possibilità' di successo e un maggior grado di soddisfazione nella realizzazione finale.
 
 Una volta che si e' definito quello che si vuole realizzare, i primi passi sono: 
 -lavoro di pianificazione
