@@ -8,12 +8,13 @@ Non è come me lo sarei immaginato ma gradirei avere almeno una stanza per me e 
 
 Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 
-**Benefici attesi dalla sua realizzazione**
+# Benefici attesi dalla sua realizzazione
 
-Respirare un aria di nuovo, giovane e moderno, che rispecchiasse i miei gusti.
-poter avere posto per tutte le cose (abbastanza armadi)
-ambienti luminosi
-camera per gli ospiti che possa anche funzionare come studio
+1. Vivere in piena libertà
+2. Respirare un aria di modernizzazione.
+3. Avere posto per tutte le cose
+4. Ambiente al quanto luminoso, preferibilmente in led così risparmio
+5. Camera degli ospiti che posso usare anche come un piccolo ufficio
 
 Obiettivi del progetto
 S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
