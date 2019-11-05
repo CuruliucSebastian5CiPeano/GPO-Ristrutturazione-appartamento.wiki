@@ -68,7 +68,7 @@ In una metafora geografica, descrivendo un area, ad esempio il centro di Torino,
 
 # Piano logico temporale
 
-
+![](https://github.com/CuruliucSebastian5CiPeano/GPO-Ristrutturazione-appartamento/blob/master/Product%20Development.png)
 
 # Piano dei costi
 Il budget è di 20000€. Al quale devo tenere conto delle spese in più per gli eventuali imprevisti, la quale somma è di 5000€. Devo essere in grado di mantenermi nella linea del budget senza oltrepassarlo oppure fare un altro mutuo in banca. 
