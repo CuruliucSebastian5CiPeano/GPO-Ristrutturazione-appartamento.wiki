@@ -1,4 +1,4 @@
-**GPO-Ristrutturazione-appartamento wiki!**
+# GPO-Ristrutturazione-appartamento wiki!
 
 Dopo duri mesi di lavoro, sono riuscito a fare un mutuo in banca e comprare un appartamento.. è tempo di iniziare un nuovo capitolo nella mia vita!
 
