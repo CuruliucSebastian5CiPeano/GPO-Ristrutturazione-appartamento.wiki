@@ -60,14 +60,17 @@ In una metafora geografica, descrivendo un area, ad esempio il centro di Torino,
 
 
 # Analisi dei rischi
-sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
-possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi
-Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
-La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente
-Piano logico temporale
-Uso ONLINE GANTT Information Technology
+1. Nuove idee o cose che mi sono scordato di dichiarare all'inizio del progetto, alle quali dovrei dedicare del tempo ad inserirle, aggiungendo cosi spese in più oppure in termini di tempo
+1. Gli imprevisti ci saranno di sicuro: mi devo aspettare a tutto cercando di non intralciare troppo la tabella di lancio rispettando prima di tutto il budget
+1. Mi dovrei concentrare personalmente ad assicurarmi che il lavoro sia fatto bene con i giusti materiali che ho ordinato
+1. Un imprevisto da parte dell'architetto, un suo sbaglio magari, oppure dell'azienda edile che sta eseguendo i lavori
+1. Materiali scadenti o quelli non richiesti, cercando di accorgermene al momento dell'acquisto
 
-Piano dei costi
+# Piano logico temporale
+
+[https://imgur.com/DqsIIIm](https://imgur.com/DqsIIIm)
+
+# Piano dei costi
 Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
 
 Procedure di verifica dell'avanzamento dei lavori
