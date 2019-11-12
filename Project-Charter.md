@@ -57,7 +57,7 @@ In una metafora geografica, descrivendo un area, ad esempio il centro di Torino,
 * > a est da San Maurizio (città)
 > La parte piu' importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
 
-
+![](https://raw.githubusercontent.com/CuruliucSebastian5CiPeano/GPO-Ristrutturazione-appartamento/master/wbs.png)
 
 # Analisi dei rischi
 1. Nuove idee o cose che mi sono scordato di dichiarare all'inizio del progetto, alle quali dovrei dedicare del tempo ad inserirle, aggiungendo cosi spese in più oppure in termini di tempo
