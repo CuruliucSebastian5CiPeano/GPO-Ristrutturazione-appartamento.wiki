@@ -71,7 +71,19 @@ In una metafora geografica, descrivendo un area, ad esempio il centro di Torino,
 ![](https://github.com/CuruliucSebastian5CiPeano/GPO-Ristrutturazione-appartamento/blob/master/Product%20Development.png)
 
 # Piano dei costi
-Il budget è di 25000€. Al quale devo tenere conto delle spese in più per gli eventuali imprevisti, la quale somma è di 7000€. Devo essere in grado di mantenermi nella linea del budget senza oltrepassarlo oppure fare un altro mutuo in banca. 
+Il budget è di 25000€. Al quale devo tenere conto delle spese in più per gli eventuali imprevisti, la quale somma è di 7000€. Devo essere in grado di mantenermi nella linea del budget senza oltrepassarlo oppure fare un altro mutuo in banca.
+
+***
+
+1. Consultando vari architetti, posso stimare che il costo stimato sia intorno ai 1300€;
+1. Attraverso ricerche, ho appreso che la rimodernazione di interni ha un costo medio di 900€;
+1. Chiedendo un preventivo all'azienda EDIL Valentino s.r.l, il costo medio di una ristrutturazione è 25€ al metro quadro,
+1. e per l'installazione di un impianto domestico dovrei spendere dai 4000€ ai 10000€;
+1. Oltretutto, necessito di uno studio con caratteristiche specifiche, che mi porterebbe a una spesa stimata di 3000€;
+1. La creazione di un bagno e di una camera da letto per gli ospiti, dovrebbe costare mediamente intorno ai 11000€;
+1. Il fondo di riserva destinato agli incidenti e a spese impreviste avrà un saldo iniziale di 7000€.
+
+In totale, le spese stimate saranno di 32000€.
 
 # Procedure di verifica dell'avanzamento dei lavori
 **Si identificano le seguenti MILE STONE:**
