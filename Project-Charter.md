@@ -45,18 +45,6 @@ Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 
 # Ambito di progetto
 
-> L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
-
-In una metafora geografica, descrivendo un area, ad esempio il centro di Torino, per essere piu' chiari di cosa intendiamo, potremmo dire che:
-
-È delimitato:
-
-* > a nord da Corso Palermo (quartiere Barriera di Milano) e Corso Novara (quartiere Barriera di Milano)
-* > a ovest da Corso Giulio Cesare(quartiere Barriera di Mlano) e Corso Principe Oddone (quartiere San Donato)
-* > a sud da Corso Vittorio Emanuele II (quartieri Crocetta e San Salvario)
-* > a est da San Maurizio (città)
-> La parte piu' importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
-
 ![](https://raw.githubusercontent.com/CuruliucSebastian5CiPeano/GPO-Ristrutturazione-appartamento/master/wbs.png)
 
 # Analisi dei rischi
