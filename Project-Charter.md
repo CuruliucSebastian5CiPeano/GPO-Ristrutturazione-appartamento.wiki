@@ -56,7 +56,7 @@ Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 
 # Piano logico temporale
 
-![](https://github.com/CuruliucSebastian5CiPeano/GPO-Ristrutturazione-appartamento/blob/master/Product%20Development.png)
+![](https://github.com/CuruliucSebastian5CiPeano/GPO-Ristrutturazione-appartamento/blob/master/MileStone.png?raw=true)
 
 # Piano dei costi
 Il budget è di 25000€. Al quale devo tenere conto delle spese in più per gli eventuali imprevisti, la quale somma è di 7000€. Devo essere in grado di mantenermi nella linea del budget senza oltrepassarlo oppure fare un altro mutuo in banca.
